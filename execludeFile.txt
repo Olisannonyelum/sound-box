@@ -1,0 +1,3 @@
+#list of file to be excluded art
+
+UPLOAD_TRACK/*
